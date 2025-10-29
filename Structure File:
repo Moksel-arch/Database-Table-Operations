@@ -1,0 +1,29 @@
+File Structure: Database Table Operations
+
+I. Introduction
+- Project Overview
+- Project Status
+
+II. Lab Goals
+- Overview of the lab objectives
+- Specific skills practiced (CREATE, SHOW, ALTER, DROP)
+
+III. Lab Environment & Tools
+- Database Management System (MariaDB)
+- Environment (AWS EC2)
+- Interface (Terminal/SQL Client)
+- Language (SQL/DDl)
+
+IV. Step-by-Step Experience
+- Connecting to the Host
+- Creating Database and Tables
+- Modifying Table Structure (ALTER)
+- Cleaning Up (DROP)
+
+V. Key Commands Practiced
+- Examples of SQL commands used in the lab
+
+VI. About Me
+- Your name and background
+- Context of the project (AWS re/Start program)
+- Contact information (Email)
